@@ -1,0 +1,2014 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbnb</title>
+  <link rel="icon" type="image" href="./assets/logo-icon.avif">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <!-- Navbar -->
+    <nav class="flex" id="navbar">
+      <div id="logo">
+        <img src="./assets/navbar/mainlogo.png" alt="Main logo" />
+      </div>
+
+      <div class="nav-item-con flex">
+        <div class="nav-items flex" id="home">
+          <img src="./assets/navbar/nav-home.avif" alt="Homes" />
+          <a href="#">Homes</a>
+        </div>
+
+        <div class="nav-items flex" id="experiences">
+          <img src="./assets/navbar/nav-baloon.avif" alt="Experiences image" />
+          <a href="#">Experiences</a>
+        </div>
+
+        <div class="nav-items flex" id="services">
+          <img src="./assets/navbar/nav-ringbell.avif" alt="Services" />
+          <a href="#">Services</a>
+        </div>
+      </div>
+
+      <div class="menu flex">
+        <div class="menu-para">
+          <p>Become a host</p>
+        </div>
+        <div class="menu-icon flex">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true" role="presentation"
+            focusable="false" style="
+                display: block;
+                height: 16px;
+                width: 16px;
+                fill: currentcolor;
+              ">
+            <path
+              d="M8 .25a7.77 7.77 0 0 1 7.75 7.78 7.75 7.75 0 0 1-7.52 7.72h-.25A7.75 7.75 0 0 1 .25 8.24v-.25A7.75 7.75 0 0 1 8 .25zm1.95 8.5h-3.9c.15 2.9 1.17 5.34 1.88 5.5H8c.68 0 1.72-2.37 1.93-5.23zm4.26 0h-2.76c-.09 1.96-.53 3.78-1.18 5.08A6.26 6.26 0 0 0 14.17 9zm-9.67 0H1.8a6.26 6.26 0 0 0 3.94 5.08 12.59 12.59 0 0 1-1.16-4.7l-.03-.38zm1.2-6.58-.12.05a6.26 6.26 0 0 0-3.83 5.03h2.75c.09-1.83.48-3.54 1.06-4.81zm2.25-.42c-.7 0-1.78 2.51-1.94 5.5h3.9c-.15-2.9-1.18-5.34-1.89-5.5h-.07zm2.28.43.03.05a12.95 12.95 0 0 1 1.15 5.02h2.75a6.28 6.28 0 0 0-3.93-5.07z">
+            </path>
+          </svg>
+        </div>
+        <div class="menu-icon flex">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true" role="presentation"
+            focusable="false" style="
+                display: block;
+                fill: none;
+                height: 16px;
+                width: 16px;
+                stroke: currentcolor;
+                stroke-width: 3;
+                overflow: visible;
+              ">
+            <g fill="none">
+              <path d="M2 16h28M2 24h28M2 8h28"></path>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Filter section -->
+    <div id="filter" class="flex">
+      <div class="search-desti">
+        <span>Where</span>
+        <p>Search destinations</p>
+      </div>
+      <div class="add-date">
+        <span>When</span>
+        <p>Add dates</p>
+      </div>
+      <div class="flex" id="search">
+        <div>
+          <span>Who</span>
+          <p>Add guests</p>
+        </div>
+        <button id="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="flex">
+    <p>
+      Continue searching for homes in Manali
+      <span>8-15 Feb &nbsp; 2 guests</span>
+      <span class="greaterThan">&gt;</span>
+    </p>
+    <img src="./assets/hero-img.jfif" alt="hero image" />
+  </section>
+
+  <!-- Main Section -->
+  <main id="main-content">
+    <!--Devi Temple Section-->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Stay near Hidimba Devi Temple
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1541793913259219925/original/de6fee5f-5aff-4acf-b4e8-398e88951f4d.jpeg?im_w=1200"
+            alt="Vashist" />
+          <p>Place to stay in Vashist</p>
+          <p class="price-rating">
+            ₹6,810 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1145704342873761711/original/8bd99aa0-79d9-4574-b7ae-2e6d0a540127.jpeg?im_w=1200"
+            alt="Manali" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹22,936 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.94
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQwNzY2MzY3MjkyMTA0OTI0Mg==/original/b3cd948f-e1b6-46d4-bd9d-1583a0f29cd9.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹5,263 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1541793913259219925/original/84ba1dbf-f766-467e-86e7-a283f54931fb.jpeg?im_w=960"
+            alt="Vashist" />
+          <p>Place to stay in Vashist</p>
+          <p class="price-rating">
+            ₹8,765 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-597043721368782351/original/54fec9e8-4e23-44fa-9eb2-069cdf17dc4e.jpeg?im_w=960"
+            alt="Vashist" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹35,719 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1448326087556815159/original/b83d60a6-c609-484b-9a7b-12111a1f8827.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Guest house in Manali</p>
+          <p class="price-rating">
+            ₹6,810 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1125958354450232192/original/60cfb673-9517-48ef-905b-72a35b33f71e.jpeg?im_w=960"
+            alt="Vashist" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹8,621 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1137747812554862011/original/73bd3fe3-2f12-4a14-8dc2-70a3e8ae4f5f.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹635,719 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI5OTA2Nzc3Njk5Njk5MzUxNA%3D%3D/original/1f206c8e-b957-4acc-b3a5-cd61977420d8.jpeg?im_w=720"
+            alt="Vashist" />
+          <p>Earthen home in Manali</p>
+          <p class="price-rating">
+            ₹16,400 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.74
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/a68e05cd-de88-48ff-99e6-7a2b9dad368a.jpg?im_w=720"
+            alt="Manali" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/0eb4f839-a286-4bb4-bb49-2bcad4e1ab92.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹9,360 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.47
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Available for similar dates -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Available for similar dates
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/45d7dfe6-a8fd-4a0e-b00c-1b4a10565d03.jpg?im_w=960"
+            alt="Manali" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹14,699 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.83
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1145704342873761711/original/8bd99aa0-79d9-4574-b7ae-2e6d0a540127.jpeg?im_w=1200"
+            alt="Manali" />
+          <p>Bed and breakfast in Manali</p>
+          <p class="price-rating">
+            ₹19,506 for 6 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1541793913259219925/original/84ba1dbf-f766-467e-86e7-a283f54931fb.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Place to stay in Vashist</p>
+          <p class="price-rating">
+            ₹9,395 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.95
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1295998153191821454/original/86007022-f1d7-4d3b-b021-b8d8b0b0e734.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Cottage in Manali</p>
+          <p class="price-rating">
+            ₹9,996 for 4 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.81
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1420337627316187960/original/89d624ae-6a72-4db0-b444-13cf008c2648.jpeg?im_w=960"
+            alt="Vashist" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹4,793 for 4 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.92
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1140410105528221688/original/a22c65d4-e143-4841-85bc-4b8fd2839308.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Flat in Manali</p>
+          <p class="price-rating">
+            ₹12,594 for 6 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1296215073956775173/original/25c590e5-4497-4851-8e50-b7d4953475c1.jpeg?im_w=960"
+            alt="Vashist" />
+          <p>Cabin in Manali</p>
+          <p class="price-rating">
+            ₹26,700 for 4 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1160154366393677227/original/a34f1fb2-3d9e-4d62-8abc-464f62ccce71.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Flat in Manali</p>
+          <p class="price-rating">
+            ₹12,637 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1449183789355548027/original/6c7c9f31-ac72-4152-b526-b02bed0c872d.png?im_w=720"
+            alt="Vashist" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹6,4391 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.74
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ1ODU5NDg0ODQwMjMxMTg2NQ==/original/5bdd22aa-d1a4-4bd3-9eb8-c99f004fd3b7.jpeg?im_w=720"
+            alt="Nasogi" />
+          <p>Home in Nasogi</p>
+          <p class="price-rating">
+            ₹8,730 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/4474c4cc-6fc3-4c9c-b0f0-06d728121a0e.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stay in Lahul & Spiti -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Stay in Lahul & Spiti
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/f688ea07-0a89-4900-b310-8b7d2fe67ed0.jpg?im_w=960"
+            alt="Manali" />
+          <p>Room in Manali</p>
+          <p class="price-rating">
+            ₹13,219 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.87
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-53338397/original/3e19883d-7f30-4201-9cf5-7a0e513faa58.jpeg?im_w=960"
+            alt="Kotli" />
+          <p>Tiny home in Kotli</p>
+          <p class="price-rating">
+            ₹15,707 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1330922950003162916/original/68024c3e-1e10-4110-9594-5762d3d7ac33.jpeg?im_w=960"
+            alt="Jagatsukh" />
+          <p>Cabin in Jagatsukh</p>
+          <p class="price-rating">
+            ₹14,220 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.77
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1273788706221058538/original/7c3fb3a7-e43d-477a-8f01-1ee62c72feef.jpeg?im_w=960"
+            alt="Manali" />
+          <p>Cottage in Manali</p>
+          <p class="price-rating">
+            ₹20,995 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.96
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1335345080376947016/original/a2c2d760-ed5f-4ac4-9ea2-17e762fa2f1c.jpeg?im_w=960"
+            alt="Raila" />
+          <p>Room in Raila</p>
+          <p class="price-rating">
+            ₹13,563 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1449798492950191298/original/44bd044e-b36a-4840-948a-710e1fc1c988.jpeg?im_w=960"
+            alt="Raison" />
+          <p>Cottage in Raison</p>
+          <p class="price-rating">
+            ₹17,967 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1315939583240538498/original/7ce54962-c8cc-403a-8e85-330e85ff0c17.jpeg?im_w=960"
+            alt="Tandi" />
+          <p>Room in Tandi</p>
+          <p class="price-rating">
+            ₹11,195 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-926906337638264277/original/a4d39197-a2e9-4c8b-b9de-69e505cddc6a.jpeg?im_w=960"
+            alt="Sainj" />
+          <p>Cabin in Sainj</p>
+          <p class="price-rating">
+            ₹12,082,719 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.77
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI5OTA2Nzc3Njk5Njk5MzUxNA%3D%3D/original/1f206c8e-b957-4acc-b3a5-cd61977420d8.jpeg?im_w=720"
+            alt="Vashist" />
+          <p>Earthen home in Manali</p>
+          <p class="price-rating">
+            ₹16,400 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.74
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/a68e05cd-de88-48ff-99e6-7a2b9dad368a.jpg?im_w=720"
+            alt="Manali" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/0eb4f839-a286-4bb4-bb49-2bcad4e1ab92.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹9,360 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.47
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular homes in Kangra -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Popular homes in Kangra
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1522176332165591864/original/4026da63-a5af-49bb-927e-f6f063a9c3d0.jpeg?im_w=960"
+            alt="Dharamshala" />
+          <p>Flat in Dharamshala</p>
+          <p class="price-rating">
+            ₹20,288 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-690400248828641673/original/5f2be88b-65a2-46a5-a5e4-3ba5f939d97e.jpeg?im_w=960"
+            alt="Rakkar" />
+          <p>Apartment in Rakkar</p>
+          <p class="price-rating">
+            ₹16,471 for 6 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.86
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMxOTQyMzMyMjg1ODM5NjM4OA==/original/917d88a0-1cfa-4315-9d40-021c803b5119.jpeg?im_w=960"
+            alt="Yol" />
+          <p>Room in Yol</p>
+          <p class="price-rating">
+            ₹6,710 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0MjkwODg%3D/original/2eb107a2-ac0b-40a7-85ba-9867b749805a.jpeg?im_w=960"
+            alt="Machhan" />
+          <p>Apartment in Machhan</p>
+          <p class="price-rating">
+            ₹13,811 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1412278154480176036/original/ccbe2589-85a7-4e22-acec-de3d9e284099.jpeg?im_w=960"
+            alt="Dharamshala" />
+          <p>Flat in Dharamshala</p>
+          <p class="price-rating">
+            ₹17,461 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1297624429661582721/original/888a0793-3de4-4066-91d9-63ad6f880cb6.jpeg?im_w=960"
+            alt="Dharamshala" />
+          <p>Room in Dharamshala</p>
+          <p class="price-rating">
+            ₹23,726 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.92
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/f0a4b00a-d28c-41ab-bf95-a2b1cac7a1ac.jpg?im_w=480"
+            alt="Dharamshala" />
+          <p>Bed and breakfast in Dharamshala</p>
+          <p class="price-rating">
+            ₹5,923 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.92
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1334578872953477118/original/22e76bf6-2cdb-4a4e-bb4d-a093721b6f18.jpeg?im_w=960"
+            alt="Dharamshala" />
+          <p>Room in Dharamshala</p>
+          <p class="price-rating">
+            ₹7,621 for 7 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.94
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1522176332165591864/original/4026da63-a5af-49bb-927e-f6f063a9c3d0.jpeg?im_w=720"
+            alt="Dharamshala" />
+          <p>Flat in Dharamshala</p>
+          <p class="price-rating">
+            ₹15,172 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ1ODU5NDg0ODQwMjMxMTg2NQ==/original/5bdd22aa-d1a4-4bd3-9eb8-c99f004fd3b7.jpeg?im_w=720"
+            alt="Nasogi" />
+          <p>Home in Nasogi</p>
+          <p class="price-rating">
+            ₹8,730 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/4474c4cc-6fc3-4c9c-b0f0-06d728121a0e.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Available in Solan this weekend -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Available in Solan this weekend
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-48003619/original/78cf0781-42d3-4eb9-98fe-4d304c6b5e89.jpeg?im_w=960"
+            alt="Barog" />
+          <p>Apartment in Barog</p>
+          <p class="price-rating">
+            ₹5,684 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/6ddbf0a9-0481-4fe5-99a1-d6d70008915f.jpg?im_w=960"
+            alt="Barog" />
+          <p>Villa in Barog</p>
+          <p class="price-rating">
+            ₹20,085 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-751218413572604595/original/636007d2-bccc-440c-aeaf-caf525d7147d.jpeg?im_w=960"
+            alt="Solan" />
+          <p>Apartment in Solan</p>
+          <p class="price-rating">
+            ₹6,277 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.83
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1395618695681168712/original/a6433b0a-d2a2-4e96-afc5-89bf19bcc148.jpeg?im_w=960"
+            alt="Shimla" />
+          <p>Cottage in Manali</p>
+          <p class="price-rating">
+            ₹6,859 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1206545904150645159/original/902ff1b9-d252-4c79-8ff8-c5777611e69f.jpeg?im_w=960"
+            alt="Dharmpur" />
+          <p>Flat in Dharmpur</p>
+          <p class="price-rating">
+            ₹6,765 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.97
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1415844072097443188/original/bf5d7fd8-191e-4c25-99b6-8431e8c548ad.jpeg?im_w=960"
+            alt="Shimla" />
+          <p>Hotel in Shimla</p>
+          <p class="price-rating">
+            ₹13,775 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/34d978a0-29ba-43e7-8765-c00595544e37.jpg?im_w=960"
+            alt="Kasauli" />
+          <p>Cottage in Kasauli</p>
+          <p class="price-rating">
+            ₹13,877 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.97
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ3MzIwMDg1MzE1NjEyNjIzNg==/original/4a025117-4f87-4459-ac5c-f700ef5db24f.jpeg?im_w=960"
+            alt="Chandigarh" />
+          <p>Home in New Chandigarh</p>
+          <p class="price-rating">
+            ₹6,186 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.96
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI5OTA2Nzc3Njk5Njk5MzUxNA%3D%3D/original/1f206c8e-b957-4acc-b3a5-cd61977420d8.jpeg?im_w=720"
+            alt="Vashist" />
+          <p>Earthen home in Manali</p>
+          <p class="price-rating">
+            ₹16,400 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.74
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/0eb4f839-a286-4bb4-bb49-2bcad4e1ab92.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹9,360 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.47
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/a68e05cd-de88-48ff-99e6-7a2b9dad368a.jpg?im_w=720"
+            alt="Manali" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Places to stay in Jaipur -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Popular homes in Jaipur
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1461931001954381576/original/6973ded6-1a4e-43f6-acf6-6ed554ec46aa.jpeg?im_w=960"
+            alt="Hathroi" />
+          <p>Place to stay in Hathroi</p>
+          <p class="price-rating">
+            ₹7,800 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.98
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-690400248828641673/original/5f2be88b-65a2-46a5-a5e4-3ba5f939d97e.jpeg?im_w=960"
+            alt="Jaipur" />
+          <p>Apartment in Jaipur</p>
+          <p class="price-rating">
+            ₹4,363 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1259039137546518939/original/0301a01c-5122-4995-82c5-24c3159eb6d3.jpeg?im_w=960"
+            alt="Jaipur" />
+          <p>Apartment in Jaipur</p>
+          <p class="price-rating">
+            ₹4,107 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.92
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1434124201896711060/original/57b0a6a9-3de8-48e1-abec-6cdf8d0ddc19.jpeg?im_w=960"
+            alt="Machhan" />
+          <p>Apartment in Jaipur</p>
+          <p class="price-rating">
+            ₹4,781 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1516829566252716079/original/eb5da480-bbf6-42b7-902c-7c38dabef73c.jpeg?im_w=960"
+            alt="Jaipur" />
+          <p>Apartment in Jaipur</p>
+          <p class="price-rating">
+            ₹5,250 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.94
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-32933743/original/6baa4029-211a-45c9-a473-c3c0d18b4b7b.jpeg?im_w=960"
+            alt="Jaipur" />
+          <p>Apartment in Jaipur</p>
+          <p class="price-rating">
+            ₹3,035 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1457184850651321265/original/fda0ca76-6028-40e2-af7f-a1d241a034a0.jpeg?im_w=960"
+            alt="Jaipur" />
+          <p>Flat in Jaipur</p>
+          <p class="price-rating">
+            ₹7,532 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.97
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1172551320442696331/original/0d118823-317f-4324-9bc6-3583c620a4ed.jpeg?im_w=960"
+            alt="Dharamshala" />
+          <p>Place to stay in Hathroi</p>
+          <p class="price-rating">
+            ₹3,194 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1171446270691609546/original/2ca81a58-0b25-417e-9529-ec76221ddfcd.jpeg?im_w=480"
+            alt="Dharamshala" />
+          <p>Flat in Dharamshala</p>
+          <p class="price-rating">
+            ₹15,172 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ1ODU5NDg0ODQwMjMxMTg2NQ==/original/5bdd22aa-d1a4-4bd3-9eb8-c99f004fd3b7.jpeg?im_w=720"
+            alt="Nasogi" />
+          <p>Home in Nasogi</p>
+          <p class="price-rating">
+            ₹8,730 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/4474c4cc-6fc3-4c9c-b0f0-06d728121a0e.jpg?im_w=720"
+            alt="Manali" />
+          <p>Hotel in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Check out homes in Bengaluru -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Check out homes in Bengaluru
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1118422882348724135/original/403b30c4-5959-4574-b281-00befa858bb7.jpeg?im_w=960"
+            alt="Koramangala" />
+          <p>Apartment in Koramangala</p>
+          <p class="price-rating">
+            ₹6,504 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1096365467309628265/original/aa2f1eed-2157-4932-8be8-ebe60a697732.jpeg?im_w=960"
+            alt="Koramangala" />
+          <p>Flat in Koramangala</p>
+          <p class="price-rating">
+            ₹6,391 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.89
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMzMDk2OTQyNDA1OTA2NjEyMA%3D%3D/original/4e2a2965-dc87-455a-96b3-adf814650f07.jpeg?im_w=960"
+            alt="Banaswadi" />
+          <p>Apartment in Banaswadi</p>
+          <p class="price-rating">
+            ₹4,100 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.91
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ2MjM0ODgzMjAyMTAyMjc1Mw==/original/0d427bcb-7f12-495a-806d-f0c2f622bd7b.png?im_w=960"
+            alt="Bengaluru" />
+          <p>Tiny home in Bengaluru</p>
+          <p class="price-rating">
+            ₹5,250 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.99
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1413858431883771385/original/1b106e35-1218-4e67-9f83-7d55e739c9ab.jpeg?im_w=960"
+            alt="Bellandur" />
+          <p>Flat in Bellandur</p>
+          <p class="price-rating">
+            ₹6,072 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.92
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1270314768198309910/original/0cdd2574-c852-4591-af57-a815b502793f.jpeg?im_w=960"
+            alt="Narayanpur" />
+          <p>Apartment in Narayanpur</p>
+          <p class="price-rating">
+            ₹4,563 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.97
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1544768147132950158/original/efa02ea7-8a59-417c-8012-30501c380206.jpeg?im_w=960"
+            alt="Bengaluru" />
+          <p>Flat in Bengaluru</p>
+          <p class="price-rating">
+            ₹6,272 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6Nzg4MDk5MTA3NTIzNjk0ODE0/original/646921e6-1ac3-4251-9512-031484291bff.jpeg?im_w=960"
+            alt="Bengaluru" />
+          <p>Room in BTM Layout</p>
+          <p class="price-rating">
+            ₹3,880 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6Nzg4MDk5MTA3NTIzNjk0ODE0/original/ab817872-ceb0-4be8-8cd4-edc7b3163243.jpeg?im_w=480"
+            alt="Bengaluru" />
+          <p>Home in Bengaluru</p>
+          <p class="price-rating">
+            ₹20,400 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.74
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1544768147132950158/original/32744d07-fa82-4fc8-a497-af01f1640d08.jpeg?im_w=480"
+            alt="Bengaluru" />
+          <p>Hotel in Bengaluru</p>
+          <p class="price-rating">
+            ₹9,360 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.4
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://a0.muscache.com/im/pictures/a68e05cd-de88-48ff-99e6-7a2b9dad368a.jpg?im_w=720"
+            alt="Manali" />
+          <p>Home in Manali</p>
+          <p class="price-rating">
+            ₹17,255 for 5 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.93
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular homes in North Goa -->
+    <section class="all-place-cards">
+      <div class="cards-heading flex">
+        <h3>
+          Popular homes in North Goa
+          <span><i class="fa-solid fa-arrow-right"></i></span>
+        </h3>
+        <div class="heading-icons flex">
+          <div class="left-arrow flex">
+            <i class="fa-solid fa-less-than"></i>
+          </div>
+          <div class="right-arrow flex">
+            <i class="fa-solid fa-greater-than"></i>
+          </div>
+        </div>
+      </div>
+      <div class="cards-container flex">
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1591045831422082607/original/f2049783-6eec-4fa1-833d-82b15e122a96.jpeg?im_w=960"
+            alt="Arpora" />
+          <p>Flat in Arpora</p>
+          <p class="price-rating">
+            ₹5,035 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1593549539295792548/original/dbcecb39-34c7-4f1f-ade7-a43610ba3c55.jpeg?im_w=960"
+            alt="Arpora" />
+          <p>Flat in Arpora</p>
+          <p class="price-rating">
+            ₹4,565 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/airflow/Hosting-1470411065877695119/original/bf62ecf1-b9f7-44d9-8d42-ed476e661212.jpg?im_w=960"
+            alt="Vagator" />
+          <p>Apartment in Vagator</p>
+          <p class="price-rating">
+            ₹4,739 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.91
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1500697847339998159/original/39db508b-7928-4beb-8de8-10739888a4e0.jpeg?im_w=960"
+            alt="Siolim" />
+          <p>Flat in Siolim</p>
+          <p class="price-rating">
+            ₹4,900 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.95
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1471728320082161301/original/c02fecb4-fdf0-4eed-9f70-b822f96760c8.jpeg?im_w=960"
+            alt="Vagator" />
+          <p>Flat in Vagator</p>
+          <p class="price-rating">
+            ₹7,646 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/miso/Hosting-1292457555834960343/original/8d0eb9e8-4528-4377-9539-f11dcca035b8.jpeg?im_w=960"
+            alt="Condolim" />
+          <p>Flat in Condolim</p>
+          <p class="price-rating">
+            ₹6,950 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.88
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1446142900337550972/original/19de831e-c671-4e06-b1e2-508c3b725ba1.jpeg?im_w=960"
+            alt="Anjuna" />
+          <p>Home in Anjuna</p>
+          <p class="price-rating">
+            ₹6,400 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1498708385886161506/original/0091f17f-40f6-4fc5-9504-04bddb62c851.jpeg?im_w=720"
+            alt="Goa" />
+          <p>Flat in North Goa</p>
+          <p class="price-rating">
+            ₹5,706 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.79
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQwOTIyMzk1MjYwNjA0NTEyNQ==/original/25090216-49b9-4287-a07a-404f5b46f69d.jpeg?im_w=720"
+            alt="Siolim" />
+          <p>Flat in Siolim</p>
+          <p class="price-rating">
+            ₹4,800 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1573839693863099463/original/16700aca-338b-4c9a-bb04-a5179df85eb5.jpeg?im_w=720"
+            alt="Condolim" />
+          <p>Apartment in Condolim</p>
+          <p class="price-rating">
+            ₹6,845 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            4.9
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://a0.muscache.com/im/pictures/hosting/Hosting-1599299089527292296/original/122ab805-0b77-4634-a0ab-a0f22378c2ea.jpeg?im_w=720"
+            alt="Siolim" />
+          <p>Flat in Siolim</p>
+          <p class="price-rating">
+            ₹13,695 for 2 nights
+            <span>
+              <i class="fa-solid fa-star star"></i>
+            </span>
+            5.0
+          </p>
+
+          <div class="img-top-msg flex">
+            <p class="fav-msg">Guest favourite</p>
+            <i class="fa-regular fa-heart heart"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer id="footer">
+    <section id="footer-nav" class="flex">
+
+      <h2>Inspiration for future getaways</h2>
+
+      <div id="footer-nav-con">
+        <a href="#" class="footer-popular">Popular</a>
+        <a href="#">Arts & culture</a>
+        <a href="#">Beach</a>
+        <a href="#">Mountains</a>
+        <a href="#">Outdoors</a>
+        <a href="#">Things to do</a>
+      </div>
+
+      <div id="footer-places-name" class="flex">
+        <div class="footer-places-card-con flex">
+          <div class="footer-places-card">
+            <p class="places-name">Barcelona</p>
+            <p class="places-for">House rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Tokyo</p>
+            <p class="places-for">Villa rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">North Myrtle Beach</p>
+            <p class="places-for">Holiday rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Nice</p>
+            <p class="places-for">Flat rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Gulf Shores</p>
+            <p class="places-for">House rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Amsterdam</p>
+            <p class="places-for">Cabin rentals</p>
+          </div>
+        </div>
+        <div class="footer-places-card-con flex">
+          <div class="footer-places-card">
+            <p class="places-name">San Antonio</p>
+            <p class="places-for">Flat rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Osaka</p>
+            <p class="places-for">Monthly rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Sarasota</p>
+            <p class="places-for">Cottage rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Branson</p>
+            <p class="places-for">Holiday rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Charlotte</p>
+            <p class="places-for">Apartment rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Raliegh</p>
+            <p class="places-for">Monthly rentals</p>
+          </div>
+        </div>
+        <div class="footer-places-card-con flex">
+          <div class="footer-places-card">
+            <p class="places-name">Brooklyn</p>
+            <p class="places-for">Holiday rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Cleveland</p>
+            <p class="places-for">Holiday rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Portland</p>
+            <p class="places-for">Villa rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Florida Keys</p>
+            <p class="places-for">Holiday rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <p class="places-name">Sacramento</p>
+            <p class="places-for">Apartment rentals</p>
+          </div>
+          <div class="footer-places-card">
+            <a class="places-name show-more">
+              Show more <i class="fa-solid fa-angle-down"></i>
+            </a>
+            <!-- <p class="places-for">Cabin rentals</p> -->
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="footer-help" class="flex">
+      <div class="footer-help-con flex">
+        <h3>Support</h3>
+        <a href="#">Help Center</a>
+        <a href="#">Get help with a safety issue</a>
+        <a href="#">AirCover</a>
+        <a href="#">Anti-discrimination</a>
+        <a href="#">Disability support</a>
+        <a href="#">Cancellation options</a>
+        <a href="#">Report neighbourhood concern</a>
+      </div>
+      <div class="footer-help-con flex">
+        <h3>Hosting</h3>
+        <a href="#">Airbnb your home</a>
+        <a href="#">Airbnb your experience</a>
+        <a href="#">Airbnb your service</a>
+        <a href="#">AirCover for Hosts</a>
+        <a href="#">Hosting resources</a>
+        <a href="#">Community forum</a>
+        <a href="#">Hosting responsibly</a>
+        <a href="#">Join a free hosting class</a>
+        <a href="#">Find a co‑host</a>
+        <a href="#">Refer a host</a>
+      </div>
+      <div class="footer-help-con flex">
+        <h3>Airbnb</h3>
+        <a href="#">2025 Summer Release</a>
+        <a href="#">Newsroom</a>
+        <a href="#">Careers</a>
+        <a href="#">Investors</a>
+        <a href="#">Airbnb.org emergency stays</a>
+      </div>
+    </section>
+
+    <section id="terms-container" class="flex">
+      <div class="copyright">
+        <p>
+          © 2026 Airbnb, Inc. &nbsp; ·&nbsp;
+          <span><a href="#">Privacy</a></span>&nbsp; ·&nbsp; <span><a href="#">Terms</a></span>&nbsp; ·&nbsp;
+          <span><a href="#">Company details</a></span>
+        </p>
+      </div>
+      <div class="social-media flex">
+        <p class="flex">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true" role="presentation"
+            focusable="false" style="
+                display: block;
+                height: 16px;
+                width: 16px;
+                fill: currentcolor;
+              ">
+            <path
+              d="M8 .25a7.77 7.77 0 0 1 7.75 7.78 7.75 7.75 0 0 1-7.52 7.72h-.25A7.75 7.75 0 0 1 .25 8.24v-.25A7.75 7.75 0 0 1 8 .25zm1.95 8.5h-3.9c.15 2.9 1.17 5.34 1.88 5.5H8c.68 0 1.72-2.37 1.93-5.23zm4.26 0h-2.76c-.09 1.96-.53 3.78-1.18 5.08A6.26 6.26 0 0 0 14.17 9zm-9.67 0H1.8a6.26 6.26 0 0 0 3.94 5.08 12.59 12.59 0 0 1-1.16-4.7l-.03-.38zm1.2-6.58-.12.05a6.26 6.26 0 0 0-3.83 5.03h2.75c.09-1.83.48-3.54 1.06-4.81zm2.25-.42c-.7 0-1.78 2.51-1.94 5.5h3.9c-.15-2.9-1.18-5.34-1.89-5.5h-.07zm2.28.43.03.05a12.95 12.95 0 0 1 1.15 5.02h2.75a6.28 6.28 0 0 0-3.93-5.07z">
+            </path>
+          </svg>
+          &nbsp; English (IN)
+        </p>
+        <p><i class="fa-solid fa-indian-rupee-sign"></i> INR</p>
+        <div class="social-icon">
+          <i class="fa-brands fa-facebook flex"></i>
+        </div>
+        <div class="social-icon">
+          <i class="fa-brands fa-x-twitter flex"></i>
+        </div>
+        <div class="social-icon">
+          <i class="fa-brands fa-instagram flex"></i>
+        </div>
+      </div>
+    </section>
+  </footer>
+</body>
+
+</html>
